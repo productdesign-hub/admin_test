@@ -1,0 +1,41 @@
+/* Input — 높이 40 고정, 토큰 변수만 사용 */
+.field {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-8);
+  height: 40px;
+  padding: 0 var(--spacing-16);
+  border: 1px solid var(--border-primary);
+  border-radius: var(--radius-10);
+  background: var(--bg-primary);
+  box-sizing: border-box;
+  transition: border-color 0.12s;
+}
+.field:focus-within {
+  border-color: var(--border-focused);
+}
+.error {
+  border-color: var(--fill-error);
+}
+.input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: var(--font-size-14);
+  color: var(--text-primary);
+  letter-spacing: var(--font-letter-spacing--2);
+}
+.input::placeholder {
+  color: var(--text-quaternary);
+}
+.input:disabled {
+  color: var(--text-disabled);
+}
+.suffix {
+  font-size: var(--font-size-14);
+  font-weight: var(--font-weight-500);
+  color: var(--text-secondary);
+  flex-shrink: 0;
+}

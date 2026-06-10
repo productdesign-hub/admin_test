@@ -1,0 +1,24 @@
+/* Tab — 토큰 변수만 사용 */
+.list {
+  display: inline-flex;
+  gap: var(--spacing-24);
+  border-bottom: 1px solid var(--border-primary);
+}
+.tab {
+  appearance: none;
+  background: none;
+  border: none;
+  padding: var(--spacing-8) var(--spacing-4);
+  font-size: var(--font-size-14);
+  font-weight: var(--font-weight-500);
+  color: var(--text-quaternary);
+  letter-spacing: var(--font-letter-spacing--2);
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+  transition: color 0.12s, border-color 0.12s;
+}
+.active {
+  color: var(--text-primary);
+  border-bottom-color: var(--text-primary);
+}

@@ -1,0 +1,32 @@
+/* Radio — 토큰 변수만 사용 */
+.wrap { display: inline-flex; align-items: center; gap: var(--spacing-8); cursor: pointer; }
+.input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.circle {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-primary);
+  box-sizing: border-box;
+  position: relative;
+  flex-shrink: 0;
+  transition: border-color 0.12s;
+}
+.input:checked + .circle { border-color: var(--fill-primary); }
+.input:checked + .circle::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--fill-primary);
+  transform: translate(-50%, -50%);
+}
+.input:disabled + .circle { background: var(--fill-disabled); }
+.label {
+  font-size: var(--font-size-14);
+  color: var(--text-primary);
+  letter-spacing: var(--font-letter-spacing--2);
+}

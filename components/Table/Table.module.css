@@ -1,0 +1,35 @@
+/* Table — 토큰 변수만. 헤더 medium / 값 regular */
+.card {
+  border: 1px solid var(--border-primary);
+  border-radius: var(--radius-12);
+  overflow: hidden;
+  background: var(--bg-primary);
+}
+.table { width: 100%; border-collapse: collapse; }
+
+.th, .td {
+  padding: 0 var(--spacing-20);
+  height: 48px;
+  font-size: var(--font-size-14);
+  letter-spacing: var(--font-letter-spacing--2);
+  border-bottom: 1px solid var(--border-primary);
+}
+.th {
+  background: var(--bg-secondary);
+  font-weight: var(--font-weight-500); /* 라벨류 medium */
+  color: var(--text-secondary);
+}
+.td {
+  font-weight: var(--font-weight-400); /* 값 regular */
+  color: var(--text-primary);
+}
+.table tr:last-child .td { border-bottom: none; }
+
+/* align */
+.left { text-align: left; }
+.center { text-align: center; }
+.right { text-align: right; }
+
+/* type */
+.link { color: var(--text-accent-primary); cursor: pointer; }
+.number { font-variant-numeric: tabular-nums; }

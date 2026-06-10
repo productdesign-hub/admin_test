@@ -1,0 +1,48 @@
+/* Checkbox — 토큰 변수만 사용 */
+.wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-8);
+  cursor: pointer;
+}
+.input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+.box {
+  width: 20px;
+  height: 20px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-6);
+  background: var(--bg-primary);
+  box-sizing: border-box;
+  flex-shrink: 0;
+  position: relative;
+  transition: background-color 0.12s, border-color 0.12s;
+}
+.input:checked + .box {
+  background: var(--fill-primary);
+  border-color: var(--fill-primary);
+}
+.input:checked + .box::after {
+  content: '';
+  position: absolute;
+  left: 6px;
+  top: 2px;
+  width: 5px;
+  height: 10px;
+  border: solid var(--text-inverse-primary);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+.input:disabled + .box {
+  background: var(--fill-disabled);
+  border-color: var(--border-primary);
+}
+.label {
+  font-size: var(--font-size-14);
+  color: var(--text-primary);
+  letter-spacing: var(--font-letter-spacing--2);
+}

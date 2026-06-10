@@ -1,0 +1,23 @@
+/* Switch — 토큰 변수만 사용 */
+.wrap { display: inline-flex; cursor: pointer; }
+.input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.track {
+  width: 44px;
+  height: 24px;
+  border-radius: 999px;
+  background: var(--fill-disabled);
+  padding: 2px;
+  box-sizing: border-box;
+  transition: background-color 0.15s;
+}
+.thumb {
+  display: block;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--static-white, #fff);
+  transition: transform 0.15s;
+}
+.input:checked + .track { background: var(--fill-primary); }
+.input:checked + .track .thumb { transform: translateX(20px); }
+.input:disabled + .track { opacity: 0.5; }

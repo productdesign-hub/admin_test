@@ -1,0 +1,17 @@
+/* Tag — 토큰 변수만 사용 */
+.tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px var(--spacing-8);
+  border-radius: var(--radius-4);
+  font-size: var(--font-size-12);
+  font-weight: var(--font-weight-500);
+  letter-spacing: var(--font-letter-spacing--2);
+  white-space: nowrap;
+}
+
+.grey   { background: var(--bg-tertiary);          color: var(--text-secondary); }
+.blue   { background: var(--fill-primary-weak);    color: var(--text-accent-primary); }
+.red    { background: var(--fill-error-weak);      color: var(--text-accent-error); }
+.orange { background: var(--fill-warning-weak);    color: var(--text-accent-warning); }
+.green  { background: var(--fill-success-weak);    color: var(--text-accent-success); }
